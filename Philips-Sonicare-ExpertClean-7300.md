@@ -20,14 +20,6 @@ First toothbrush to be reverse engineered for this project.
 
 ### Device specific
 
-String FIRMWARE_REVISION_CHARACTERISTIC_UUID = (10790);        // Handle: 4A
-String HARDWARE_REVISION_CHARACTERISTIC_UUID = (10791);		   // Handle: 48
-String MANUFACTURER_NAME_CHARACTERISTIC_UUID = (10793);        // Handle: 42
-String MODEL_NUMBER_CHARACTERISTIC_UUID = (10788);			   // Handle: 44
-String SERIAL_NUMBER_CHARACTERISTIC_UUID = (10789);			   // Handle: 46
-String SOFTWARE_REVISION_CHARACTERISTIC_UUID = (10792); 	   // Handle: 4C
-String SYSTEM_ID_CHARACTERISTIC_UUID = (10787);				   // Handle: 4E
-UUID SYSTEM_BATTERY_LEVEL_CHARACTERISTIC_UUID = (10777));	   // Handle: 3D
 
 
 ## Special Remarks

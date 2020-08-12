@@ -6,20 +6,29 @@ First toothbrush to be reverse engineered for this project.
 
 ### General
 
+The should be pretty much the same for any toothbrush.
+
+
 | Name              | Handle   | UUID                                   | Type | Values |
 |-------------------|----------|----------------------------------------|------|--------|
-| System Battery    | `0x003D` | `00002a19-0000-1000-8000-00805f9b34fb`
-| Manufacturer Name | `0x0042` | `00002a29-0000-1000-8000-00805f9b34fb`
-| Model Number      | `0x0044` | `00002a24-0000-1000-8000-00805f9b34fb`
-| Serial Number     | `0x0046` | `00002a25-0000-1000-8000-00805f9b34fb`
-| Hardware Revision | `0x0048` | `00002a27-0000-1000-8000-00805f9b34fb`
-| Firmware Revision | `0x004A` | `00002a26-0000-1000-8000-00805f9b34fb`
-| Software Revision | `0x004C` | `00002a28-0000-1000-8000-00805f9b34fb`
-| System ID         | `0x004E` | `00002a23-0000-1000-8000-00805f9b34fb`
+| System Battery    | `0x003D` | `00002a19-0000-1000-8000-00805f9b34fb` |
+| Manufacturer Name | `0x0042` | `00002a29-0000-1000-8000-00805f9b34fb` |
+| Model Number      | `0x0044` | `00002a24-0000-1000-8000-00805f9b34fb` |
+| Serial Number     | `0x0046` | `00002a25-0000-1000-8000-00805f9b34fb` |
+| Hardware Revision | `0x0048` | `00002a27-0000-1000-8000-00805f9b34fb` |
+| Firmware Revision | `0x004A` | `00002a26-0000-1000-8000-00805f9b34fb` |
+| Software Revision | `0x004C` | `00002a28-0000-1000-8000-00805f9b34fb` |
+| System ID         | `0x004E` | `00002a23-0000-1000-8000-00805f9b34fb` |
 
 
 ### Device specific
 
+| Name                | Handle   | UUID                                   | Type | Values |
+|---------------------|----------|----------------------------------------|------|--------|
+| Vibration Intensity | `0x001F` | `477ea600-a260-11e4-ae37-0002a5d540b0` | int  | 0,1,2  |
+| Mode                | `0x0012` | `477ea600-a260-11e4-ae37-0002a5d54080` | int  | 0,1,2  |
+
+**Mode** corresponds  to `clean`(0), `gum health`(1) or `deep clean`(2).
 
 
 ## Special Remarks

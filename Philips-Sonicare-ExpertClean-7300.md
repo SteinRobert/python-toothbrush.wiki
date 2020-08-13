@@ -41,7 +41,10 @@ The should be pretty much the same for any toothbrush.
 
 ## Special Remarks
 
-`477EA600-A260-11E4-AE37-0002A5D54130` - `0x0058` (C6417f0 / mo34819a) Some kind of byte array. 
+`477EA600-A260-11E4-AE37-0002A5D54130` - `0x0058` (C6417f0 / mo34819a) Some kind of byte array.
+ 
 `477EA600-A260-11E4-AE37-0002A5D540E0` (C6544x / mo32463a) byte array.
+
 `477EA600-A260-11E4-AE37-0002A5D54220` got something to do with brush head and ring id.
+
 `477EA600-A260-11E4-AE37-0002A5D54010` - Handle state changed

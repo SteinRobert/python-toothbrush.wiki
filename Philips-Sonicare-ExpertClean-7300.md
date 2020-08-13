@@ -29,7 +29,7 @@ The should be pretty much the same for any toothbrush.
 | Brushing Time       | `0x0015` | `477ea600-a260-11e4-ae37-0002a5d54090` | int  |        |
 | Routine Length      | `0x0018` | `477ea600-a260-11e4-ae37-0002a5d54091` | int  |        |
 | Intensity           | `0x001F` | `477ea600-a260-11e4-ae37-0002a5d540b0` | int  | 0,1,2  |
-| Latest Session  ID  | `0x005F  | `477EA600-A260-11E4-AE37-0002A5D540D0` | int  | |
+| Latest Session  ID  | `0x005F`  | `477EA600-A260-11E4-AE37-0002A5D540D0` | int  | |
 | Brush Head Original | `0x0089` | `477EA600-A260-11E4-AE37-0002A5D54230` | byte[] |
 | ?                   | `0x000c - 0x0028` | `477ea600-a260-11e4-ae37-0002a5d50002` |      |        |
 | ?                   | `0x000e` | `477ea600-a260-11e4-ae37-0002a5d54070` |      |        |

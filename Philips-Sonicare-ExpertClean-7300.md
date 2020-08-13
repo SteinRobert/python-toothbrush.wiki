@@ -25,8 +25,12 @@ The should be pretty much the same for any toothbrush.
 
 | Name                | Handle   | UUID                                   | Type | Values |
 |---------------------|----------|----------------------------------------|------|--------|
-| Vibration Intensity | `0x001F` | `477ea600-a260-11e4-ae37-0002a5d540b0` | int  | 0,1,2  |
+| Intensity           | `0x001F` | `477ea600-a260-11e4-ae37-0002a5d540b0` | int  | 0,1,2  |
 | Mode                | `0x0012` | `477ea600-a260-11e4-ae37-0002a5d54080` | int  | 0,1,2  |
+| ?                   | `0x0015` | `477ea600-a260-11e4-ae37-0002a5d54090` |      |        |
+| ?                   | `0x0018` | `477ea600-a260-11e4-ae37-0002a5d54091` |      |        |
+| ?                   | `0x000e` | `477ea600-a260-11e4-ae37-0002a5d54070` |      |        |
+| ?                   | `0x000c - 0x0028` | `477ea600-a260-11e4-ae37-0002a5d50002` |      |        |
 
 **Mode** corresponds  to `clean`(0), `gum health`(1) or `deep clean`(2).
 
